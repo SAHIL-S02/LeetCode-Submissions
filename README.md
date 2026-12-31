@@ -542,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SAHIL-S02/LeetCode-Submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/SAHIL-S02/LeetCode-Submissions/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/SAHIL-S02/LeetCode-Submissions/tree/master/2076-process-restricted-friend-requests) |
 | [2685-count-the-number-of-complete-components](https://github.com/SAHIL-S02/LeetCode-Submissions/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/SAHIL-S02/LeetCode-Submissions/tree/master/3310-remove-methods-from-project) |
